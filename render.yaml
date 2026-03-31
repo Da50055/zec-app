@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: zec-app-api
+    runtime: node
+    plan: free
+    rootDir: expo/backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
